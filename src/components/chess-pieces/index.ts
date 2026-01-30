@@ -1,0 +1,12 @@
+export { default as BlackBishop } from './black-bishop';
+export { default as BlackKing } from './black-king';
+export { default as BlackKnight } from './black-knight';
+export { default as BlackPawn } from './black-pawn';
+export { default as BlackQueen } from './black-queen';
+export { default as BlackRook } from './black-rook';
+export { default as WhiteBishop } from './white-bishop';
+export { default as WhiteKing } from './white-king';
+export { default as WhiteKnight } from './white-knight';
+export { default as WhitePawn } from './white-pawn';
+export { default as WhiteQueen } from './white-queen';
+export { default as WhiteRook } from './white-rook';
